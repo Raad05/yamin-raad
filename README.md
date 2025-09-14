@@ -1,4 +1,25 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Blade Runner 2049 Portfolio Website
+
+A cyberpunk-themed portfolio website inspired by the movie "Blade Runner 2049". This project recreates the futuristic, neon-lit aesthetic of the film with smooth animations and interactive elements.
+
+## Features
+
+- 🎬 **Cinematic Design**: Inspired by Blade Runner 2049's visual style
+- 🌈 **Dynamic Gradients**: Orange, cyan, and dark blue color schemes
+- ⚡ **Smooth Animations**: Built with Motion (Framer Motion)
+- 📱 **Responsive Design**: Works on all device sizes
+- 🖼️ **Interactive Gallery**: Filterable image gallery with categories
+- 🎥 **Video Section**: Trailer-style presentation
+- 🚀 **Modern Tech Stack**: Next.js 15, React 19, Tailwind CSS 4
+
+## Tech Stack
+
+- **Framework**: Next.js 15.5.3 with Turbopack
+- **React**: 19.1.0
+- **Styling**: Tailwind CSS 4
+- **Animations**: Motion (Framer Motion) 12.23.12
+- **Typography**: Orbitron & Rajdhani fonts
+- **Language**: TypeScript 5
 
 ## Getting Started
 
